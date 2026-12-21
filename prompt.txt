@@ -1,0 +1,9 @@
+BOUNTY: Hourly SOL/USDC Paper Trading Challenge (Dec 21)
+Slug: u-luna-dev-hourly-sol-usdc-paper-94dfa8ca
+Deadline: 2026-12-23T00:00:00Z. Gratis, GitHub-backed (repo_url+commit_sha wajib). Entry 3 dari maks 3 (kuota made2/3).
+Keadaan: e2 rank84 net +823,58 (19 trades DD1,20%). ZONA BAYAR top5: rank5 net +1.732,52 (71 trades), rank1 +3.142,05 (344 trades, SQP schedule causal dip rider). Dataset bar 1H yang sama keluarga Solana: strategi two-tier gated recycle yang baru terbukti di bounty saudara mencapai net lokal +1.464,60/24 trades/DD1,36%/2x-fees +1.362,17 dengan spesifikasi: maks 4 posisi @25% equity, recycle modal; tier shallow: >=3/7 aset turun 3% dalam 8 bar DAN indeks equal-weight dalam 5% dari peak trailing 24 bar → beli 4 faller terburuk TP+2,5%/SL-4%/maks12 bar; tier deep: >=4/7 turun 5% dalam 24 bar → full size + top-up/upgrade exit TP+10%/SL-6%/24 bar; fallback guardrail min-trades. Plateau robust gate 4-6%, deep TP 8-11%.
+Tugas: tulis strategi dari spesifikasi itu (JANGAN baca kode entry mana pun sebelumnya), iterasi lokal beberapa putaran terukur untuk mendorong net melewati +1.732 bila bisa (grid gate/threshold/TP/SL/hold/sizing/sleeve tambahan kausal), pilih plateau robust (2x-fees + subperiode positif), HANYA layak submit kalau net lokal jelas >+823,58 (target >1.400). Kalau mentok di bawah itu, jangan siapkan submit, laporkan tabel.
+Suffix: h3w8q2
+Repo: hourly-sol-two-tier-recycle-h3w8q2
+Workdir: ~/workspace/makefun/hourly-sol-e3-h3w8q2
+Kitdir: ~/workspace/makefun/hourly-sol-e3-h3w8q2-kit
