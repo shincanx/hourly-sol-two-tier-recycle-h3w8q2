@@ -1,8 +1,9 @@
 # Hourly SOL Two-Tier Recycle
 
-[![make.fun](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca.svg)](https://make.fun/c/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca)
-[![rank](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca/shincanx/hourly-sol-two-tier-recycle-h3w8q2/rank.svg)](https://make.fun/c/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca)
-[![reward](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca/shincanx/hourly-sol-two-tier-recycle-h3w8q2/reward.svg)](https://make.fun/c/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca)
+[![make.fun · u-luna-dev-hourly-sol-usdc-paper-94dfa8ca](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hourly-sol-usdc-paper-94dfa8ca)
+[![rank](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca/shincanx/hourly-sol-two-tier-recycle-h3w8q2/rank.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hourly-sol-usdc-paper-94dfa8ca)
+[![reward](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca/shincanx/hourly-sol-two-tier-recycle-h3w8q2/reward.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hourly-sol-usdc-paper-94dfa8ca)
+
 
 Deterministic paper-trading bot for the [Hourly SOL/USDC Paper Trading
 Challenge (Dec 21)](https://make.fun/c/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca)
